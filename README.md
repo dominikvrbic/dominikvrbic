@@ -24,5 +24,4 @@ I take a small number of advisory engagements each year (board advisor, retained
 
 - Website and writing: [dominikvrbic.com](https://dominikvrbic.com)
 - LinkedIn: [linkedin.com/in/dominik-vrbic](https://www.linkedin.com/in/dominik-vrbic/)
-- X: [@dominikvrbic](https://x.com/dominikvrbic)
 - Email: dominikvrbic01@gmail.com
